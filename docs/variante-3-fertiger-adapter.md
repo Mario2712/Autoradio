@@ -58,17 +58,64 @@ Bekannte Hersteller solcher Adapter sind z. B. Yatour, Xcarlink oder Dension. Au
 ## 2. Einbau
 
 1. **Radio-Code bereithalten** und das **Radio ausbauen**, siehe [radio-ausbauen.md](radio-ausbauen.md). Der Hauptstecker bleibt stecken.
-2. Den 12-poligen Stecker des Adapters **in den freien CD-EXT-Steckplatz** auf der Rückseite des Radios stecken, bis er einrastet. Er passt nur in einer Richtung, also keine Gewalt anwenden.
-   Hat der Adapter eine **Masseleitung mit Ringöse** (z. B. beim BlueMusic-Adapter), diese an eine **Masseschraube am Metallrahmen** hinter dem Radio schrauben. Die Schraube lösen, die Öse darunterlegen und wieder festziehen.
-3. **Testen, bevor alles wieder eingebaut wird:**
+2. **Masseleitung anschließen**, falls vorhanden (z. B. beim BlueMusic-Adapter das Kabel mit der Ringöse). Wie das genau geht, steht in [Abschnitt 2a](#2a-masseleitung-anschließen). Erst die Masse anschließen, dann den Stecker einstecken.
+3. Den 12-poligen Stecker des Adapters **in den freien CD-EXT-Steckplatz** auf der Rückseite des Radios stecken, bis er einrastet. Er passt nur in einer Richtung, also keine Gewalt anwenden.
+4. **Testen, bevor alles wieder eingebaut wird:**
    1. Zündung an, Radio einschalten.
    2. Mehrmals **MEDIA** drücken. Statt „NO CD“ sollte jetzt eine CD-Wechsler-Anzeige kommen, z. B. „CD 1 TR 01“.
    3. Am Handy nach dem Bluetooth-Gerät des Adapters suchen und koppeln. Der Name steht in der Anleitung des Adapters.
    4. Musik abspielen und prüfen, ob die Titeltasten am Radio funktionieren.
-4. **Adapter verstauen:** Die Adapterbox hinter dem Radio oder im Schacht darunter mit Kabelbindern oder Klettband befestigen, damit nichts klappert. Für guten Bluetooth-Empfang **nicht direkt auf das Metallgehäuse des Radios** legen.
-5. **Mikrofon verlegen**, falls vorhanden: Gute Plätze sind die Lenksäulenverkleidung oder die Kante des Armaturenbretts links vom Lenkrad. Das Kabel hinter Verkleidungen führen und **nicht über oder hinter Airbag-Abdeckungen** legen.
-6. **Radio wieder einbauen**, ohne Kabel einzuklemmen. Es muss hörbar einrasten.
-7. **Am ersten Abend den einfachen Ruhestrom-Test machen**, siehe [Abschnitt 3](#3-batterie-schonen-ruhestrom-prüfen).
+5. **Adapter verstauen:** Die Adapterbox hinter dem Radio oder im Schacht darunter mit Kabelbindern oder Klettband befestigen, damit nichts klappert. Für guten Bluetooth-Empfang **nicht direkt auf das Metallgehäuse des Radios** legen.
+6. **Mikrofon verlegen**, falls vorhanden: Gute Plätze sind die Lenksäulenverkleidung oder die Kante des Armaturenbretts links vom Lenkrad. Das Kabel hinter Verkleidungen führen und **nicht über oder hinter Airbag-Abdeckungen** legen.
+7. **Radio wieder einbauen**, ohne Kabel einzuklemmen. Es muss hörbar einrasten.
+8. **Am ersten Abend den einfachen Ruhestrom-Test machen**, siehe [Abschnitt 3](#3-batterie-schonen-ruhestrom-prüfen).
+
+---
+
+## 2a. Masseleitung anschließen
+
+Das Kabel mit der **Ringöse** verbindet den Adapter mit der **Fahrzeugmasse**. Ohne gute Masse funktioniert der Adapter evtl. nicht, oder es brummt.
+
+### Was ihr braucht
+
+- passenden Schraubendreher bzw. Torx- oder Steckschlüssel für die gewählte Schraube
+- **Multimeter** (empfohlen, zum Prüfen)
+- Taschenlampe
+
+### Den richtigen Massepunkt finden
+
+Gesucht ist eine **Metallschraube in blankem Metall**, die das Kabel mit der Ringöse **ohne Spannung** erreicht. Gut geeignet sind:
+
+- eine Schraube, mit der der **metallene Radioschacht oder ein Metallhalter** hinter dem Radio befestigt ist, oder
+- eine Schraube am **Metallträger des Armaturenbretts** im Radioschacht.
+
+**Nicht verwenden:**
+
+- ❌ Schrauben in **Kunststoff** (keine Masse)
+- ❌ Schrauben am **Radiogehäuse** selbst (dort ist das Garantie-/Verschlusssiegel, und das Radio wird herausgezogen)
+- ❌ Schrauben von **Airbag**, **Lenksäule** oder anderen sicherheitsrelevanten Teilen
+- ❌ **Keine Löcher bohren** und keine eigenen Schrauben ins Armaturenbrett drehen
+
+### Massepunkt prüfen (mit Multimeter)
+
+1. Zündung aus.
+2. Multimeter auf **Widerstand (Ω)** bzw. **Durchgangsprüfung** stellen.
+3. Eine Messspitze an die ausgewählte Schraube halten, die andere an das **Metallgehäuse des Radios**, z. B. eine blanke Stelle am Blechrand. Das Gehäuse ist über den Hauptstecker mit Masse verbunden.
+4. Ergebnis:
+   - **unter ca. 1 Ω** bzw. der Durchgangspiepser ertönt: ✅ guter Massepunkt
+   - **hoher Widerstand oder kein Piepser:** ❌ andere Schraube suchen
+
+Ohne Multimeter ist eine Schraube, die direkt in **blankem, unlackiertem Metall** sitzt, meistens auch in Ordnung. Wenn es später brummt, ist die Masse als Erstes zu prüfen.
+
+### Anschließen
+
+1. **Zündung aus.**
+2. Die gewählte Schraube **herausdrehen**. Nicht nur lockern, sonst sitzt die Öse nicht flach.
+3. Die **Ringöse auf die Schraube** stecken, sodass sie flach unter dem Schraubenkopf liegt.
+   Passt die Öse nicht über die Schraube, nicht aufbiegen: Beim Baumarkt gibt es Kabelschuhe mit größerem Loch. Den alten Kabelschuh abschneiden und den neuen mit einer Crimpzange aufquetschen.
+4. Die Schraube **wieder fest eindrehen**, aber nicht überdrehen.
+5. **Zugprobe:** Vorsichtig am Kabel ziehen. Die Öse darf sich nicht drehen oder lösen.
+6. Das Kabel so legen, dass es beim Einschieben des Radios **nicht eingeklemmt** wird oder an scharfen Blechkanten scheuert.
 
 ---
 
@@ -110,6 +157,27 @@ Gemessen wird der **Ruhestrom des ganzen Autos** an der Batterie.
 
 > Den 10-A-Bereich während der ganzen Messung beibehalten. Beim Aufwachen des Autos fließen kurz mehrere Ampere, und das würde die Sicherung im mA-Bereich des Multimeters durchbrennen lassen.
 
+### Längere Standzeit (z. B. 2–3 Wochen Urlaub)
+
+3 Wochen sind gut 500 Stunden. So viel Ladung verbraucht der Adapter in dieser Zeit **zusätzlich** zum Auto selbst:
+
+| Ruhestrom des Adapters | Verbrauch in 3 Wochen | Bewertung |
+|---|---|---|
+| 1 mA | ca. 0,5 Ah | ✅ unbedeutend |
+| 5 mA | ca. 2,5 Ah | ✅ unkritisch |
+| 10 mA | ca. 5 Ah | ⚠️ merkbar, bei schwacher Batterie oder im Winter heikel |
+| 20 mA | ca. 10 Ah | ❌ kritisch |
+| 50 mA | ca. 25 Ah | ❌ Das Auto springt danach sehr wahrscheinlich nicht mehr an |
+
+**Zur Einordnung:** Die Batterie im Polo hat etwa 45–60 Ah. Sicher starten kann man aber nur mit gut der Hälfte davon, und bei Kälte oder einer älteren Batterie noch weniger. Das Auto selbst verbraucht im Stand zusätzlich etwa 20–30 mA, in 3 Wochen also ungefähr 10–15 Ah.
+
+**Faustregel:** Für 2–3 Wochen Standzeit sollte der Adapter im Ruhezustand **unter etwa 5 mA** brauchen. Besteht er den einfachen Test oben, schläft er also wirklich, ist das sehr wahrscheinlich der Fall.
+
+**Wenn ihr ganz sicher gehen wollt oder der Test schlecht ausgefallen ist:**
+
+- Vor dem Urlaub das Radio herausziehen und **den Adapter abstecken**. Der Hauptstecker bleibt drin, der Radio-Code wird also nicht gebraucht.
+- Oder ein **Batterie-Erhaltungsladegerät** anschließen, falls es am Stellplatz eine Steckdose gibt.
+
 ---
 
 ## 4. Bedienung
@@ -129,7 +197,7 @@ Gemessen wird der **Ruhestrom des ganzen Autos** an der Batterie.
 |---|---|
 | MEDIA zeigt weiter nur „NO CD“ | Stecker sitzt nicht richtig: neu einstecken. Oder der Adapter arbeitet über AUX statt über CD-Wechsler-Emulation: zurückgeben. |
 | Radio zeigt „SAFE“ | Das Radio war stromlos: Radio-Code eingeben |
-| Brummen oder Pfeifen | Massetrennfilter (ca. 8 €) zwischen Adapter und Radio, falls der Adapter einen Klinken-Zwischenstecker hat. Sonst den Händler fragen. |
+| Brummen oder Pfeifen | Zuerst die Masseleitung prüfen: Öse fest und an blankem Metall? Siehe [Abschnitt 2a](#2a-masseleitung-anschließen). Hilft das nicht, einen Massetrennfilter (ca. 8 €) einsetzen, falls der Adapter einen Klinken-Zwischenstecker hat. Sonst den Händler fragen. |
 | Bluetooth bricht ab | Adapter weiter weg vom Metallgehäuse legen |
 | Ton zu leise oder verzerrt | Am Handy die Lautstärke auf etwa 80–90 % stellen und mit dem Radio regeln |
 | Batterie nach längerer Standzeit leer | Der Adapter schläft nicht ein: [Ruhestrom prüfen](#3-batterie-schonen-ruhestrom-prüfen). Bestätigt sich der Verdacht, den Adapter reklamieren oder bis dahin bei langer Standzeit abstecken. |
