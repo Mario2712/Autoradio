@@ -65,6 +65,7 @@ Bekannte Hersteller solcher Adapter sind z. B. Yatour, Xcarlink oder Dension. Au
    2. Mehrmals **MEDIA** drücken. Statt „NO CD“ sollte jetzt eine CD-Wechsler-Anzeige kommen, z. B. „CD 1 TR 01“.
    3. Am Handy nach dem Bluetooth-Gerät des Adapters suchen und koppeln. Der Name steht in der Anleitung des Adapters.
    4. Musik abspielen und prüfen, ob die Titeltasten am Radio funktionieren.
+   5. Etwas lauter drehen und auf **Brummen oder Pfeifen** achten. Damit ist auch die Masseleitung geprüft, siehe [Abschnitt 2a](#prüfen-funktionstest-standardweg).
 5. **Adapter verstauen:** Die Adapterbox hinter dem Radio oder im Schacht darunter mit Kabelbindern oder Klettband befestigen, damit nichts klappert. Für guten Bluetooth-Empfang **nicht direkt auf das Metallgehäuse des Radios** legen.
 6. **Mikrofon verlegen**, falls vorhanden: Gute Plätze sind die Lenksäulenverkleidung oder die Kante des Armaturenbretts links vom Lenkrad. Das Kabel hinter Verkleidungen führen und **nicht über oder hinter Airbag-Abdeckungen** legen.
 7. **Radio wieder einbauen**, ohne Kabel einzuklemmen. Es muss hörbar einrasten.
@@ -74,38 +75,27 @@ Bekannte Hersteller solcher Adapter sind z. B. Yatour, Xcarlink oder Dension. Au
 
 ## 2a. Masseleitung anschließen
 
-Das Kabel mit der **Ringöse** verbindet den Adapter mit der **Fahrzeugmasse**. Ohne gute Masse funktioniert der Adapter evtl. nicht, oder es brummt.
+Das Kabel mit der **Ringöse** verbindet den Adapter mit der **Fahrzeugmasse**. Es führt selbst keine Spannung. Ein Kurzschluss oder ein Schaden am Radio ist dadurch praktisch ausgeschlossen. Schlimmstenfalls funktioniert der Adapter nicht, oder es brummt. Ob die Masse passt, zeigt der **Funktionstest**, ein Multimeter braucht ihr dafür nicht.
 
 ### Was ihr braucht
 
 - passenden Schraubendreher bzw. Torx- oder Steckschlüssel für die gewählte Schraube
-- **Multimeter** (empfohlen, zum Prüfen)
 - Taschenlampe
+- ein Tuch zum Unterlegen, damit keine Schraube hinter das Armaturenbrett fällt (ein magnetischer Schraubendreher hilft auch)
 
 ### Den richtigen Massepunkt finden
 
-Gesucht ist eine **Metallschraube in blankem Metall**, die das Kabel mit der Ringöse **ohne Spannung** erreicht. Gut geeignet sind:
+Gesucht ist eine **Metallschraube, die in blankem Metall sitzt** (Metallblech oder Metallmutter, unlackiert bzw. glänzend), und die das Kabel mit der Ringöse **ohne Spannung** erreicht. Gut geeignet sind:
 
 - eine Schraube, mit der der **metallene Radioschacht oder ein Metallhalter** hinter dem Radio befestigt ist, oder
 - eine Schraube am **Metallträger des Armaturenbretts** im Radioschacht.
 
 **Nicht verwenden:**
 
-- ❌ Schrauben in **Kunststoff** (keine Masse)
+- ❌ Schrauben in **Kunststoff** oder in **lackiertem** Metall (keine bzw. schlechte Masse)
 - ❌ Schrauben am **Radiogehäuse** selbst (dort ist das Garantie-/Verschlusssiegel, und das Radio wird herausgezogen)
 - ❌ Schrauben von **Airbag**, **Lenksäule** oder anderen sicherheitsrelevanten Teilen
 - ❌ **Keine Löcher bohren** und keine eigenen Schrauben ins Armaturenbrett drehen
-
-### Massepunkt prüfen (mit Multimeter)
-
-1. Zündung aus.
-2. Multimeter auf **Widerstand (Ω)** bzw. **Durchgangsprüfung** stellen.
-3. Eine Messspitze an die ausgewählte Schraube halten, die andere an das **Metallgehäuse des Radios**, z. B. eine blanke Stelle am Blechrand. Das Gehäuse ist über den Hauptstecker mit Masse verbunden.
-4. Ergebnis:
-   - **unter ca. 1 Ω** bzw. der Durchgangspiepser ertönt: ✅ guter Massepunkt
-   - **hoher Widerstand oder kein Piepser:** ❌ andere Schraube suchen
-
-Ohne Multimeter ist eine Schraube, die direkt in **blankem, unlackiertem Metall** sitzt, meistens auch in Ordnung. Wenn es später brummt, ist die Masse als Erstes zu prüfen.
 
 ### Anschließen
 
@@ -113,9 +103,41 @@ Ohne Multimeter ist eine Schraube, die direkt in **blankem, unlackiertem Metall*
 2. Die gewählte Schraube **herausdrehen**. Nicht nur lockern, sonst sitzt die Öse nicht flach.
 3. Die **Ringöse auf die Schraube** stecken, sodass sie flach unter dem Schraubenkopf liegt.
    Passt die Öse nicht über die Schraube, nicht aufbiegen: Beim Baumarkt gibt es Kabelschuhe mit größerem Loch. Den alten Kabelschuh abschneiden und den neuen mit einer Crimpzange aufquetschen.
-4. Die Schraube **wieder fest eindrehen**, aber nicht überdrehen.
+4. Die Schraube **fest, aber mit Gefühl** eindrehen. Nicht mit voller Kraft, sonst geht das Gewinde kaputt.
 5. **Zugprobe:** Vorsichtig am Kabel ziehen. Die Öse darf sich nicht drehen oder lösen.
 6. Das Kabel so legen, dass es beim Einschieben des Radios **nicht eingeklemmt** wird oder an scharfen Blechkanten scheuert.
+
+### Prüfen: Funktionstest (Standardweg)
+
+Nach dem Einstecken des Adapters (Schritt 4 im [Einbau](#2-einbau)):
+
+1. Radio an, **MEDIA** drücken: Die CD-Wechsler-Anzeige muss erscheinen.
+2. Musik vom Handy abspielen und **etwas lauter drehen**.
+3. Auf **Brummen, Pfeifen oder Knacken** achten. Am besten einmal **bei laufendem Motor**, weil Störungen dann am deutlichsten sind.
+
+- **Alles funktioniert ohne Störgeräusche:** ✅ Die Masse ist in Ordnung.
+- **Keine CD-Wechsler-Anzeige, Brummen oder Aussetzer:** ❌ Zündung aus, eine andere Schraube suchen und erneut testen.
+
+### Was schiefgehen kann
+
+| Problem | Folge | Vermeiden bzw. beheben |
+|---|---|---|
+| Schraube in Kunststoff oder lackiertem Metall | Adapter funktioniert nicht oder es brummt | Schraube in blankem Metall wählen |
+| Öse sitzt locker | Ton setzt zeitweise aus oder brummt, besonders auf holprigen Straßen | fest anziehen, Zugprobe machen |
+| Schraube überdreht | Gewinde kaputt, Schraube hält nicht | mit Gefühl anziehen |
+| Falsche Schraube (Airbag, Lenksäule) | ein Sicherheitsbauteil wird gelockert | nur Schrauben am Radioschacht direkt hinter dem Radio verwenden |
+| Kabel eingeklemmt | Kabel bricht, wieder schlechte Masse | beim Einschieben des Radios auf das Kabel achten |
+| Schraube fällt hinter das Armaturenbrett | lästige Suche | Tuch unterlegen, magnetischer Schraubendreher |
+
+<details>
+<summary><b>Optional:</b> Massepunkt mit Multimeter prüfen (nur falls eines vorhanden ist)</summary>
+
+1. Zündung aus.
+2. Multimeter auf **Widerstand (Ω)** bzw. **Durchgangsprüfung** stellen.
+3. Eine Messspitze an die ausgewählte Schraube halten, die andere an das **Metallgehäuse des Radios**, z. B. eine blanke Stelle am Blechrand. Das Gehäuse ist über den Hauptstecker mit Masse verbunden.
+4. **Unter ca. 1 Ω** bzw. der Piepser ertönt: guter Massepunkt. Sonst eine andere Schraube suchen.
+
+</details>
 
 ---
 
@@ -139,7 +161,7 @@ Im Alltag mit täglichen Fahrten fällt das selten auf. Heikel wird es bei **lan
    - **Adapter nicht mehr sichtbar:** ✅ Er schläft. Fertig.
    - **Adapter weiterhin sichtbar oder es leuchtet eine LED:** ⚠️ Der Adapter schläft nicht. Dann den genauen Test machen oder beim Händler reklamieren.
 
-### Genauer Test (mit Multimeter), nur bei Verdacht
+### Genauer Test (Multimeter oder Werkstatt), nur bei Verdacht
 
 Gemessen wird der **Ruhestrom des ganzen Autos** an der Batterie.
 
