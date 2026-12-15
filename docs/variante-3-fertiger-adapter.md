@@ -12,7 +12,23 @@ Ein fertiger Adapter wird hinten in den freien **CD-EXT-Steckplatz** des RCD 210
 
 Das ist der wichtigste Schritt. Viele günstige Adapter funktionieren am RCD 210 **nur mit freigeschaltetem AUX**, und eine Freischaltung ist bei uns nicht möglich.
 
-### Muss-Kriterien
+### ⭐ Unsere Wahl: BlueMusic Bluetooth Audio Adapter 12pin Quadlock
+
+Dieser Adapter erfüllt alle Muss-Kriterien und ist auf Amazon erhältlich (Stand Dezember 2026: 39,90 €, mit Mikrofon 48,90 €).
+
+| | |
+|---|---|
+| Produkt | **BlueMusic Bluetooth Audio Adapter 12pin Quadlock**, kompatibel mit VW RCD-210, RNS-310/315 |
+| ⚠️ Version | **„12pin ab 2010“** wählen, **nicht** „12-polig bis 2010“. Das RCD 210 wird nur bei „ab 2010“ aufgeführt. |
+| Funktionsweise | Das Radio erkennt den Adapter automatisch als **CD-Wechsler**, AUX muss nicht aktiviert werden |
+| Strom | über den Radiostecker. Zusätzlich gibt es **eine Masseleitung mit Ringöse**. |
+| Titel wechseln | ✅ über die Radiotasten |
+| Bedienung | Die Wiedergabe startet automatisch, wenn am Radio der CD-Wechsler gewählt wird, und stoppt beim Wechsel auf RADIO |
+| Telefonieren | ❌ nicht mit der Grundversion. Wer telefonieren will, nimmt die **Version mit Mikrofon** (ebenfalls „ab 2010“). |
+
+**Restrisiko:** Unser Radio ist laut Aufdruck „20/10“ etwa im Mai 2010 gebaut, also kurz vor der Grenze „ab ca. Juli 2010“ des Herstellers. Weil das RCD 210 nur bei „ab 2010“ aufgeführt ist, ist diese Version die richtige Wahl. Falls MEDIA nach dem Einstecken trotzdem weiter „NO CD“ zeigt: über Amazon gegen die Version „bis 2010“ tauschen.
+
+### Muss-Kriterien (falls ihr einen anderen Adapter sucht)
 
 | Kriterium | Worauf achten |
 |---|---|
@@ -43,6 +59,7 @@ Bekannte Hersteller solcher Adapter sind z. B. Yatour, Xcarlink oder Dension. Au
 
 1. **Radio-Code bereithalten** und das **Radio ausbauen**, siehe [radio-ausbauen.md](radio-ausbauen.md). Der Hauptstecker bleibt stecken.
 2. Den 12-poligen Stecker des Adapters **in den freien CD-EXT-Steckplatz** auf der Rückseite des Radios stecken, bis er einrastet. Er passt nur in einer Richtung, also keine Gewalt anwenden.
+   Hat der Adapter eine **Masseleitung mit Ringöse** (z. B. beim BlueMusic-Adapter), diese an eine **Masseschraube am Metallrahmen** hinter dem Radio schrauben. Die Schraube lösen, die Öse darunterlegen und wieder festziehen.
 3. **Testen, bevor alles wieder eingebaut wird:**
    1. Zündung an, Radio einschalten.
    2. Mehrmals **MEDIA** drücken. Statt „NO CD“ sollte jetzt eine CD-Wechsler-Anzeige kommen, z. B. „CD 1 TR 01“.
