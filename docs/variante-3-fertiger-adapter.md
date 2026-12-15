@@ -21,6 +21,7 @@ Das ist der wichtigste Schritt. Viele günstige Adapter funktionieren am RCD 210
 | **Anschluss** | „VW 12-Pin“ bzw. „12-polig Quadlock“ |
 | **Keine Codierung** | z. B. „Plug & Play, keine Codierung nötig“ |
 | **Rückgabe möglich** | Händler mit Rückgaberecht wählen, falls der Softwarestand doch nicht mitspielt |
+| **Schlafmodus** | „Standby-Modus“, „Auto-Sleep“ oder ein angegebener **Ruhestrom von wenigen mA**. In den Bewertungen nach „Batterie leer“ oder „Ruhestrom“ suchen. Mehr dazu in [Abschnitt 3](#3-batterie-schonen-ruhestrom-prüfen). |
 
 ### Nützliche Extras
 
@@ -50,10 +51,51 @@ Bekannte Hersteller solcher Adapter sind z. B. Yatour, Xcarlink oder Dension. Au
 4. **Adapter verstauen:** Die Adapterbox hinter dem Radio oder im Schacht darunter mit Kabelbindern oder Klettband befestigen, damit nichts klappert. Für guten Bluetooth-Empfang **nicht direkt auf das Metallgehäuse des Radios** legen.
 5. **Mikrofon verlegen**, falls vorhanden: Gute Plätze sind die Lenksäulenverkleidung oder die Kante des Armaturenbretts links vom Lenkrad. Das Kabel hinter Verkleidungen führen und **nicht über oder hinter Airbag-Abdeckungen** legen.
 6. **Radio wieder einbauen**, ohne Kabel einzuklemmen. Es muss hörbar einrasten.
+7. **Am ersten Abend den einfachen Ruhestrom-Test machen**, siehe [Abschnitt 3](#3-batterie-schonen-ruhestrom-prüfen).
 
 ---
 
-## 3. Bedienung
+## 3. Batterie schonen: Ruhestrom prüfen
+
+Der Adapter bekommt seinen Strom über den CD-EXT-Anschluss. Gute Adapter gehen in einen **Schlafmodus**, sobald das Radio aus ist, und brauchen dann kaum Strom. Schläft ein Adapter nicht richtig ein, entlädt er die Batterie, während das Auto steht.
+
+| Verbrauch des Adapters im Ruhezustand | Folge |
+|---|---|
+| wenige mA (normal bei guten Adaptern) | unproblematisch, auch nach Wochen Standzeit |
+| ca. 30–50 mA (Adapter schläft nicht richtig) | Nach etwa 2–3 Wochen Standzeit springt das Auto evtl. nicht mehr an |
+| über 100 mA (Adapter defekt oder schläft gar nicht) | nach wenigen Tagen Probleme |
+
+Im Alltag mit täglichen Fahrten fällt das selten auf. Heikel wird es bei **langen Standzeiten**, etwa im Urlaub, oder bei einer **schwachen Batterie**. Deshalb nach dem Einbau einmal prüfen:
+
+### Einfacher Test (ohne Werkzeug), empfohlen
+
+1. Radio ausschalten, Zündung aus, aussteigen und das Auto **abschließen**.
+2. Etwa **30 Minuten warten**. So lange braucht das Auto, bis alle Steuergeräte schlafen.
+3. Am Handy nach Bluetooth-Geräten suchen. Das Handy sollte sich vorher **nicht** automatisch mit dem Adapter verbinden, deshalb Bluetooth am Handy kurz aus- und wieder einschalten.
+   - **Adapter nicht mehr sichtbar:** ✅ Er schläft. Fertig.
+   - **Adapter weiterhin sichtbar oder es leuchtet eine LED:** ⚠️ Der Adapter schläft nicht. Dann den genauen Test machen oder beim Händler reklamieren.
+
+### Genauer Test (mit Multimeter), nur bei Verdacht
+
+Gemessen wird der **Ruhestrom des ganzen Autos** an der Batterie.
+
+> ⚠️ **Vorher den Radio-Code bereithalten**, siehe [radio-ausbauen.md](radio-ausbauen.md). Wird die Batterie dabei kurz getrennt, kann das Radio „SAFE“ anzeigen. Wer sich das nicht zutraut: Jede Werkstatt kann den Ruhestrom in wenigen Minuten messen.
+
+1. Motorhaube öffnen, Zündung aus, Schlüssel weit weg vom Auto, alle Türen zu.
+2. Das Multimeter auf den **10-A-Bereich für Gleichstrom** stellen. Die rote Messleitung kommt in die **10-A-Buchse**.
+3. Die Mutter der **Minus-Klemme** an der Batterie lösen, die Klemme aber noch nicht abnehmen.
+4. Eine Messspitze fest an den **Minuspol** der Batterie halten, die andere an die **Minus-Klemme**. Am besten mit Krokodilklemmen.
+5. Erst dann die Klemme vorsichtig vom Pol abheben. Der Strom fließt jetzt durch das Multimeter, und das Auto bleibt dabei ohne Unterbrechung mit Strom versorgt.
+6. **30 Minuten warten**, ohne Türen zu öffnen, sonst wacht das Auto wieder auf. Dann den Wert ablesen.
+   - **unter ca. 50 mA** (0,05 A): ✅ in Ordnung
+   - **deutlich mehr:** Radio herausziehen (Hauptstecker bleibt stecken), den Adapter abstecken und noch einmal messen. Der Unterschied zwischen beiden Messungen ist der Verbrauch des Adapters.
+7. Zum Schluss die Klemme wieder auf den Pol setzen und festziehen, **bevor** das Multimeter entfernt wird.
+
+> Den 10-A-Bereich während der ganzen Messung beibehalten. Beim Aufwachen des Autos fließen kurz mehrere Ampere, und das würde die Sicherung im mA-Bereich des Multimeters durchbrennen lassen.
+
+---
+
+## 4. Bedienung
 
 | Aktion | So geht's |
 |---|---|
@@ -64,7 +106,7 @@ Bekannte Hersteller solcher Adapter sind z. B. Yatour, Xcarlink oder Dension. Au
 
 ---
 
-## 4. Fehlersuche
+## 5. Fehlersuche
 
 | Problem | Mögliche Ursache und Lösung |
 |---|---|
@@ -73,3 +115,4 @@ Bekannte Hersteller solcher Adapter sind z. B. Yatour, Xcarlink oder Dension. Au
 | Brummen oder Pfeifen | Massetrennfilter (ca. 8 €) zwischen Adapter und Radio, falls der Adapter einen Klinken-Zwischenstecker hat. Sonst den Händler fragen. |
 | Bluetooth bricht ab | Adapter weiter weg vom Metallgehäuse legen |
 | Ton zu leise oder verzerrt | Am Handy die Lautstärke auf etwa 80–90 % stellen und mit dem Radio regeln |
+| Batterie nach längerer Standzeit leer | Der Adapter schläft nicht ein: [Ruhestrom prüfen](#3-batterie-schonen-ruhestrom-prüfen). Bestätigt sich der Verdacht, den Adapter reklamieren oder bis dahin bei langer Standzeit abstecken. |
