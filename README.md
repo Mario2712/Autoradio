@@ -28,6 +28,26 @@ Internet, Navigation, Streaming und Sprachassistent liefert das Handy. Das Auto 
 
 Daneben gibt es noch `AUX` (AF-R, AF-L, COM). AUX ist in diesem Radio aber nicht aktiv und wird nicht verwendet.
 
+## Ergebnis: Variante 3 ist eingebaut ✅
+
+Eingebaut im Dezember 2026: **BlueMusic Bluetooth Audio Adapter 12pin Quadlock**, Version **„12pin ab 2010“**, am RCD 210 MP3 (5M0 035 156 C, SW0072, Aufdruck „20/10“, also etwa Mai 2010). Details siehe [Variante 3](docs/variante-3-fertiger-adapter.md).
+
+- **Funktioniert, obwohl das Radio vor Juli 2010 gebaut wurde.** Die Version „ab 2010“ ist trotzdem die richtige.
+- Keine Codierung nötig, das Radio erkennt den Adapter als CD-Wechsler.
+- Masse an der Schraube **oben auf dem Radiogehäuse** neben dem Schaltplan-Aufkleber, siehe [Abschnitt 2a](docs/variante-3-fertiger-adapter.md#2a-masseleitung-anschließen).
+
+### Testergebnisse
+
+| Prüfung | Ergebnis |
+|---|---|
+| Bluetooth-Kopplung mit dem Handy | ✅ |
+| Titel vor/zurück über die Radiotasten | ✅ |
+| Wechsel MEDIA → RADIO (Musik stoppt) und zurück | ✅ |
+| Automatische Verbindung beim Einschalten | ✅ |
+| Lautstärke | ✅ |
+| **Ruhestrom:** 45 Minuten nach dem Abstellen ist der Adapter nicht erreichbar, weder vor dem Auto noch nach dem Aufsperren noch im Auto sitzend. Erst mit der Zündung ist er wieder da. | ✅ Er schläft. Auch 2–3 Wochen Standzeit sind unkritisch. |
+| Kein Brummen während der Fahrt | ⏳ noch offen |
+
 ## Die zwei Varianten
 
 | | [Variante 3: fertiger Adapter](docs/variante-3-fertiger-adapter.md) | [Variante 4: Selbstbau mit ESP32](docs/variante-4-selbstbau-esp32.md) |
