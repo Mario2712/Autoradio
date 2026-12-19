@@ -79,33 +79,47 @@ Das Kabel mit der **Ringöse** verbindet den Adapter mit der **Fahrzeugmasse**. 
 
 ### Was ihr braucht
 
-- passenden Schraubendreher bzw. Torx- oder Steckschlüssel für die gewählte Schraube
+- passenden Schraubendreher bzw. Torx-Bit für die gewählte Schraube
 - Taschenlampe
 - ein Tuch zum Unterlegen, damit keine Schraube hinter das Armaturenbrett fällt (ein magnetischer Schraubendreher hilft auch)
 
-### Den richtigen Massepunkt finden
+**Keine neuen Schrauben nötig.** Ihr verwendet eine Schraube, die schon am Radio sitzt.
 
-Gesucht ist eine **Metallschraube, die in blankem Metall sitzt** (Metallblech oder Metallmutter, unlackiert bzw. glänzend), und die das Kabel mit der Ringöse **ohne Spannung** erreicht. Gut geeignet sind:
+### Der richtige Massepunkt: eine Schraube am Radiogehäuse
 
-- eine Schraube, mit der der **metallene Radioschacht oder ein Metallhalter** hinter dem Radio befestigt ist, oder
-- eine Schraube am **Metallträger des Armaturenbretts** im Radioschacht.
+Am einfachsten ist eine **Schraube am Metallgehäuse des Radios**:
+
+- Das Gehäuse ist über den Hauptstecker mit der Fahrzeugmasse verbunden.
+- Der Adapter steckt sowieso hinten im Radio. Masse und Stecker bleiben zusammen, und das Radio lässt sich später samt Adapter herausziehen, ohne etwas abzuschrauben.
+
+![Masse-Schraube oben auf dem RCD 210, neben dem Schaltplan-Aufkleber](bilder/masse-schraube-rcd210.jpg)
+
+| Nr. | Position | Bewertung |
+|---|---|---|
+| **1** | **oben** auf dem Gehäuse, am hinteren Ende, direkt **neben dem Schaltplan-Aufkleber** (TEL / CD-EXT / AUX), siehe Foto | ✅ **Erste Wahl:** von oben gut erreichbar, nah am Stecker. **So haben wir es eingebaut, und es funktioniert.** |
+| **2** | an der **Seite** des Radios, hinten unten, unter dem kleinen QR-Code-Aufkleber und über dem weißen Antennenanschluss, **neben** (nicht unter) dem Siegel-Aufkleber | Alternative. Sie ist schwerer erreichbar, und die Schraube ist sehr klein: Bei uns ist sie beim Herausdrehen verloren gegangen. |
+| **3** | hinten am **Halteblech mit den Haken**, neben der roten 10-A-Sicherung | nur als Notlösung: schwer erreichbar, und das Halteblech führt das Radio beim Einschieben, ein Kabel dort kann stören |
 
 **Nicht verwenden:**
 
+- ❌ Schrauben unter dem weißen **Siegel-Aufkleber** („Garantie- und Austauschanspruch …“) an der Seite des Radios
 - ❌ Schrauben in **Kunststoff** oder in **lackiertem** Metall (keine bzw. schlechte Masse)
-- ❌ Schrauben am **Radiogehäuse** selbst (dort ist das Garantie-/Verschlusssiegel, und das Radio wird herausgezogen)
 - ❌ Schrauben von **Airbag**, **Lenksäule** oder anderen sicherheitsrelevanten Teilen
+- ❌ **Holzschrauben** (z. B. SPAX): Sie zerstören das Gewinde im Blech. Sind sie zu lang, können sie innen an die Elektronik des Radios stoßen.
 - ❌ **Keine Löcher bohren** und keine eigenen Schrauben ins Armaturenbrett drehen
 
 ### Anschließen
 
-1. **Zündung aus.**
-2. Die gewählte Schraube **herausdrehen**. Nicht nur lockern, sonst sitzt die Öse nicht flach.
-3. Die **Ringöse auf die Schraube** stecken, sodass sie flach unter dem Schraubenkopf liegt.
+1. **Zündung aus.** Das Radio herausziehen, der **Hauptstecker bleibt stecken**.
+2. Ein Tuch unterlegen. Die gewählte Schraube **ganz herausdrehen**, nicht nur lockern.
+3. Die **Ringöse auf die Schraube** stecken. Liegt beim Herausdrehen eine lose Unterlegscheibe dabei, kommt die Öse **unter** die Scheibe, direkt aufs Blech.
    Passt die Öse nicht über die Schraube, nicht aufbiegen: Beim Baumarkt gibt es Kabelschuhe mit größerem Loch. Den alten Kabelschuh abschneiden und den neuen mit einer Crimpzange aufquetschen.
-4. Die Schraube **fest, aber mit Gefühl** eindrehen. Nicht mit voller Kraft, sonst geht das Gewinde kaputt.
-5. **Zugprobe:** Vorsichtig am Kabel ziehen. Die Öse darf sich nicht drehen oder lösen.
-6. Das Kabel so legen, dass es beim Einschieben des Radios **nicht eingeklemmt** wird oder an scharfen Blechkanten scheuert.
+4. Die Öse so drehen, dass sie **möglichst gerade aufliegt** und das Kabel **nach hinten zum Stecker** zeigt. Sitzt die Schraube in einer kleinen Vertiefung im Blech, die Öse ein Stück verdrehen, bis sie nicht mehr am Rand ansteht.
+5. Die Schraube **fest, aber mit Gefühl** eindrehen. Das ist eine kleine Schraube in dünnem Blech.
+6. **Drehprobe:** Versuchen, die Öse mit den Fingern zu verdrehen. Lässt sie sich **nicht bewegen**, passt es, auch wenn sie nicht perfekt flach liegt. Wackelt sie, die Schraube noch etwas nachziehen.
+7. Das Kabel so legen, dass es beim Einschieben des Radios **nicht eingeklemmt** wird oder an scharfen Blechkanten scheuert.
+
+> **Schraube verloren?** Die Gehäuseschrauben sind sehr klein. Fällt eine hinunter, **bei ausgeschalteter Zündung** gründlich suchen: im Radioschacht (besonders hinten bei den Steckern, weil dort offene Stifte liegen), im Ablagefach darunter, um den Schalthebel, im Fußraum und zwischen Sitz und Mittelkonsole. Gut helfen ein **Magnet an einem Faden** und ein **Staubsauger mit übergezogener Strumpfhose**. Bleibt sie verschwunden: Das Loch kann offen bleiben, die anderen Schrauben halten das Gehäuse. Als Ersatz passt eine kleine **Blechschraube** gleicher Größe, keine Holzschraube. Zum Vergleich eine andere Gehäuseschraube mit in den Baumarkt nehmen.
 
 ### Prüfen: Funktionstest (Standardweg)
 
@@ -125,16 +139,17 @@ Nach dem Einstecken des Adapters (Schritt 4 im [Einbau](#2-einbau)):
 | Schraube in Kunststoff oder lackiertem Metall | Adapter funktioniert nicht oder es brummt | Schraube in blankem Metall wählen |
 | Öse sitzt locker | Ton setzt zeitweise aus oder brummt, besonders auf holprigen Straßen | fest anziehen, Zugprobe machen |
 | Schraube überdreht | Gewinde kaputt, Schraube hält nicht | mit Gefühl anziehen |
-| Falsche Schraube (Airbag, Lenksäule) | ein Sicherheitsbauteil wird gelockert | nur Schrauben am Radioschacht direkt hinter dem Radio verwenden |
+| Falsche Schraube (Airbag, Lenksäule) | ein Sicherheitsbauteil wird gelockert | nur Schrauben am Radiogehäuse verwenden, siehe Tabelle oben |
+| Holzschraube verwendet | Gewinde im Blech kaputt, bei zu langer Schraube Gefahr für die Elektronik | nur die vorhandene Gehäuseschraube verwenden |
 | Kabel eingeklemmt | Kabel bricht, wieder schlechte Masse | beim Einschieben des Radios auf das Kabel achten |
-| Schraube fällt hinter das Armaturenbrett | lästige Suche | Tuch unterlegen, magnetischer Schraubendreher |
+| Schraube fällt hinunter | lästige Suche, eine Schraube auf den offenen Stiften hinter dem Radio könnte einen Kurzschluss verursachen | Tuch unterlegen, magnetischer Schraubendreher. Verloren: siehe Hinweis „Schraube verloren?“ oben. |
 
 <details>
 <summary><b>Optional:</b> Massepunkt mit Multimeter prüfen (nur falls eines vorhanden ist)</summary>
 
 1. Zündung aus.
 2. Multimeter auf **Widerstand (Ω)** bzw. **Durchgangsprüfung** stellen.
-3. Eine Messspitze an die ausgewählte Schraube halten, die andere an das **Metallgehäuse des Radios**, z. B. eine blanke Stelle am Blechrand. Das Gehäuse ist über den Hauptstecker mit Masse verbunden.
+3. Eine Messspitze an die ausgewählte Schraube halten, die andere an eine **blanke Schraube im Radioschacht** oder an den Minuspol der Batterie.
 4. **Unter ca. 1 Ω** bzw. der Piepser ertönt: guter Massepunkt. Sonst eine andere Schraube suchen.
 
 </details>
