@@ -46,7 +46,12 @@ Eingebaut im Dezember 2026: **BlueMusic Bluetooth Audio Adapter 12pin Quadlock**
 | Automatische Verbindung beim Einschalten | ✅ |
 | Lautstärke | ✅ |
 | **Ruhestrom:** 45 Minuten nach dem Abstellen ist der Adapter nicht erreichbar, weder vor dem Auto noch nach dem Aufsperren noch im Auto sitzend. Erst mit der Zündung ist er wieder da. | ✅ Er schläft. Auch 2–3 Wochen Standzeit sind unkritisch. |
-| Kein Brummen während der Fahrt | ⏳ noch offen |
+| Kein Brummen oder Pfeifen während der Fahrt (20 Minuten auf MEDIA) | ✅ |
+| Motorstart mit und ohne vorherige Bluetooth-Verbindung | ✅ kein Unterschied |
+
+**Alle Tests bestanden.** 🎉
+
+> **Tipp aus der Praxis:** Beim Einbau und Testen war die Zündung etwa 30 Minuten an, ohne dass der Motor lief. Am nächsten Tag (kalte Dezembernacht) drehte der Anlasser einmal spürbar müde, nach einer Fahrt war alles wieder normal. Das lag nicht am Adapter, sondern an der Batterie, die durch die lange Zündung-an-Phase entladen war. Deshalb: **Beim Einbau die Zündung nur so lange wie nötig anlassen** und danach eine längere Strecke fahren, damit die Batterie nachlädt. Vor längeren Standzeiten die Batterie im Winter am besten kurz testen lassen.
 
 ## Die zwei Varianten
 
